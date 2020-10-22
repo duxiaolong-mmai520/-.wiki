@@ -6,4 +6,4 @@
 
 论坛前wuye.xsmmtoday.xyz/forums/2/论坛后
 
-导航前banana.xsmmtoday.xyz/导航后
+导航前baidu.com/导航后
