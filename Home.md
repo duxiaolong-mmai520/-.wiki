@@ -7,3 +7,5 @@
 论坛前wuye.xsmmtoday.xyz/forums/2/论坛后
 
 导航前banana.xsmmtoday.xyz/导航后
+
+博客前wuye.xsmmtoday.xyz/博客后
