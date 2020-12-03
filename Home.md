@@ -2,7 +2,7 @@
 
 公告前这是一个测试的公告页公告后
 
-影视前www.mmai520.xyz影视后
+影视前mm5200.xyz影视后
 
 论坛前wuye.xsmmtoday.xyz/forums/2/论坛后
 
