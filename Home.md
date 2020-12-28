@@ -8,4 +8,4 @@
 
 导航前banana.xsmmtoday.xyz/导航后
 
-博客前wuye.xsmmtoday.xyz/博客后
+博客前xsmmtoday.xyz/博客后
